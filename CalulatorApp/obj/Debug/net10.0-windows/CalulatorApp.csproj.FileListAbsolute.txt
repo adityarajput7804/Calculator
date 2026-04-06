@@ -1,0 +1,15 @@
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\bin\Debug\net10.0-windows\CalulatorApp.exe
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\bin\Debug\net10.0-windows\CalulatorApp.deps.json
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\bin\Debug\net10.0-windows\CalulatorApp.runtimeconfig.json
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\bin\Debug\net10.0-windows\CalulatorApp.dll
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\bin\Debug\net10.0-windows\CalulatorApp.pdb
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.AssemblyInfoInputs.cache
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.AssemblyInfo.cs
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.csproj.CoreCompileInputs.cache
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.sourcelink.json
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.dll
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\refint\CalulatorApp.dll
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.pdb
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\CalulatorApp.genruntimeconfig.cache
+C:\Users\Aditya\OneDrive\Desktop\exam\CalulatorApp\obj\Debug\net10.0-windows\ref\CalulatorApp.dll
